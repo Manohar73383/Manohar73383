@@ -15,6 +15,6 @@ I build applications on SAP XS Advanced (XSA), with SAPUI5 on the front end, Nod
 
 ## Projects
 
-- [**Leave Request App**](https://github.com/Manohar73383/leave-request-app): SAPUI5 (OpenUI5) screen with an Express REST API, SQL storage (SQLite) and automated tests
+- [**Employee Self-Service Portal**](https://github.com/Manohar73383/leave-request-app) ([live demo](https://employee-portal-uuz9.onrender.com)): leave requests, expense claims and a manager dashboard, built with SAPUI5 (OpenUI5), Express and SQL (SQLite). Demo login: `meera` / `demo123`
 - [**Power BI Dashboards**](https://github.com/Manohar73383/Power-BI-Dashboards): HR and sales dashboards
 - [**Core Java practice**](https://github.com/Manohar73383/C2TC_CoreJava): Java fundamentals exercises
